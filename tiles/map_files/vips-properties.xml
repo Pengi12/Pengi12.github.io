@@ -1,17 +1,17 @@
 <?xml version="1.0"?>
-<image xmlns="http://www.vips.ecs.soton.ac.uk//dzsave" date="2026-12-02T23:24:07.449604+02" version="8.18.7">
+<image xmlns="http://www.vips.ecs.soton.ac.uk//dzsave" date="2026-12-03T00:38:41.409298+02" version="8.18.7">
   <properties>
     <property>
       <name>width</name>
-      <value type="gint">7427</value>
+      <value type="gint">7000</value>
     </property>
     <property>
       <name>height</name>
-      <value type="gint">7424</value>
+      <value type="gint">7000</value>
     </property>
     <property>
       <name>bands</name>
-      <value type="gint">3</value>
+      <value type="gint">4</value>
     </property>
     <property>
       <name>xoffset</name>
@@ -23,11 +23,11 @@
     </property>
     <property>
       <name>xres</name>
-      <value type="gdouble">2.8340000000000001</value>
+      <value type="gdouble">5.6689999999999996</value>
     </property>
     <property>
       <name>yres</name>
-      <value type="gdouble">2.8340000000000001</value>
+      <value type="gdouble">5.6689999999999996</value>
     </property>
     <property>
       <name>vips-loader</name>
@@ -36,10 +36,6 @@
     <property>
       <name>bits-per-sample</name>
       <value type="gint">8</value>
-    </property>
-    <property>
-      <name>palette</name>
-      <value type="gint">1</value>
     </property>
     <property>
       <name>vips-sequential</name>
