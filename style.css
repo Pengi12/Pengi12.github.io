@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #111827; color: #f9fafb; }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; background: #1f2937; border-bottom: 1px solid #374151; }
+h1 { margin: 0 0 4px; font-size: 18px; font-weight: 650; }
+p { margin: 0; color: #cbd5e1; font-size: 13px; }
+.controls { display: flex; gap: 8px; }
+button { min-width: 42px; border: 1px solid #64748b; border-radius: 8px; background: #334155; color: white; padding: 8px 12px; font: inherit; cursor: pointer; }
+button:hover { background: #475569; }
+main { position: relative; flex: 1; min-height: 420px; }
+#viewer { position: absolute; inset: 0; background: #080d17; }
+#status { position: absolute; z-index: 5; left: 12px; bottom: 12px; padding: 6px 9px; border-radius: 6px; background: rgb(15 23 42 / 85%); color: #cbd5e1; font-size: 12px; pointer-events: none; }
+@media (max-width: 600px) {
+  .topbar { align-items: flex-start; flex-direction: column; }
+  main { min-height: calc(100vh - 120px); }
+}
