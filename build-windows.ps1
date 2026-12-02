@@ -14,6 +14,6 @@ if (Test-Path ".\tiles") {
 
 New-Item -ItemType Directory -Path ".\tiles" | Out-Null
 
-vips dzsave ".\map.png" ".\tiles\map" --layout dz --tile-size 256 --overlap 1 --suffix ".png"
+vips dzsave ".\map.png" ".\tiles\map" --layout dz --tile-size 512 --overlap 1 --suffix ".png"
 
 Write-Host "Done. Created PNG tiles."
