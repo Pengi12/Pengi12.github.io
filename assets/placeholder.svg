@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<defs>
+  <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+    <path d="M100 0H0V100" fill="none" stroke="#b7c7d8" stroke-width="2" opacity=".65"/>
+  </pattern>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7eee8"/><stop offset="1" stop-color="#c8d9d1"/></linearGradient>
+</defs>
+<rect width="2400" height="1600" fill="url(#bg)"/>
+<path d="M0 250 Q450 100 820 320 T1600 250 T2400 330 V700 Q1900 600 1500 760 T700 690 T0 800Z" fill="#a8c8d9"/>
+<path d="M0 1050 Q500 900 900 1100 T1700 1020 T2400 1120 V1600H0Z" fill="#b6c9a0"/>
+<path d="M200 0L550 1600M900 0L1100 1600M1700 0L1500 1600M2200 0L1950 1600M0 450L2400 900M0 1250L2400 500" stroke="#fff" stroke-width="26" fill="none" opacity=".8"/>
+<rect width="2400" height="1600" fill="url(#grid)"/>
+<g fill="#334155" font-family="Arial,sans-serif" text-anchor="middle">
+  <text x="1200" y="700" font-size="100" font-weight="bold">ИЗОБРАЖЕНИЕ-ЗАГЛУШКА</text>
+  <text x="1200" y="800" font-size="48">Замените map.jpg своей картой</text>
+  <text x="1200" y="880" font-size="34">Затем запустите ./build.sh</text>
+</g>
+</svg>
